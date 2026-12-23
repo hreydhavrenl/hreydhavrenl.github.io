@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mangadex漫画官网_MangaDex在线阅读入口与正版漫画社区指南</title>
+<meta name="description" content="mangadex漫画官网信息站，汇总MangaDex在线阅读入口、多语言漫画社区、章节更新与阅读技巧，帮助读者轻松找到喜欢的漫画。">
+<meta name="keywords" content="mangadex漫画官网,MangaDex,漫画阅读,在线漫画,漫画社区">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mangadex-guide.example/">
+<meta property="og:title" content="mangadex漫画官网_MangaDex在线阅读入口与正版漫画社区指南">
+<meta property="og:description" content="mangadex漫画官网信息站，汇总MangaDex在线阅读入口、多语言漫画社区、章节更新与阅读技巧。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e9c'/%3E%3Ctext x='32' y='42' font-size='30' font-family='Arial' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f4e9c;
+  --brand-2:#2f6fd0;
+  --brand-soft:#e8f0fc;
+  --accent:#e0672f;
+  --ink:#16233a;
+  --ink-2:#3c4a63;
+  --muted:#6b7a93;
+  --line:#dbe3ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,35,58,.08);
+  --shadow-hover:0 12px 34px rgba(31,78,156,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.skip{
+  position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;
+}
+.skip:focus{left:0}
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand);
+  letter-spacing:.2px;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 4px 12px rgba(31,78,156,.3);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1.2rem;width:44px;height:44px;border-radius:10px;
+  cursor:pointer;
+}
+nav.main-nav ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:.2rem;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:8px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf2fe 0%,#f7fbff 55%,#eef6ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  border-radius:50%;background:radial-gradient(circle,rgba(47,111,208,.18),transparent 68%);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.4rem 1.1rem 3rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;background:var(--brand);color:#fff;
+  font-size:.78rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;
+  letter-spacing:.6px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:.2rem 0 1rem;
+  letter-spacing:-.3px;
+}
+h1 .hl{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.4rem;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,78,156,.28)}
+.btn-primary:hover{background:#194080;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c3d6f2}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:.9rem;box-shadow:var(--shadow);
+  transform:rotate(-1.2deg);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual figcaption{
+  font-size:.8rem;color:var(--muted);padding:.55rem .4rem .2rem;text-align:center;
+}
+main{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+section{padding:3rem 0;scroll-margin-top:80px}
+.section-head{margin-bottom:1.7rem;max-width:70ch}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:.25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcd2f0}
+.card h3{margin:.1rem 0 .55rem;font-size:1.05rem}
+.card p{margin:0 0 .7rem;color:var(--ink-2);font-size:.93rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.18rem .55rem;border-radius:999px;margin-bottom:.6rem;
+}
+.feature-list{list-style:none;margin:.6rem 0 0;padding:0}
+.feature-list li{
+  font-size:.9rem;color:var(--ink-2);padding-left:1.2rem;position:relative;margin-bottom:.35rem;
+}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;
+  background:var(--brand-2);
+}
+/* 筛选区 */
+.filter-bar{
+  display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.3rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.6rem .9rem;border:1px solid #c9d6ea;
+  border-radius:9px;font-size:.94rem;color:var(--ink);background:#fbfdff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);background:#fff}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid #c9d6ea;background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:.2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-result{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1rem}
+/* 列表条目 */
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.article-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.article-card .body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.article-card .meta{font-size:.78rem;color:var(--muted);margin-bottom:.4rem}
+.article-card .actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.8rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.2s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:#fdeee7;border-color:var(--accent);color:#b94a1c}
+.fav-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #c9d9f2;padding-left:1.3rem}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);
+}
+.timeline .tl-date{font-size:.78rem;font-weight:700;color:var(--brand);letter-spacing:.4px}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.9rem}
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fbff}
+.faq-q .arrow{transition:.25s ease;color:var(--brand-2);font-size:1.1rem;flex:none}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-a.open{max-height:420px;padding-bottom:1rem}
+/* CTA */
+.cta-panel{
+  background:linear-gradient(135deg,#1f4e9c,#2f6fd0);color:#fff;border-radius:20px;
+  padding:2.4rem 1.6rem;display:flex;gap:1.6rem;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;box-shadow:0 14px 36px rgba(31,78,156,.26);
+}
+.cta-panel h2{margin:0 0 .5rem;font-size:1.5rem;color:#fff}
+.cta-panel p{margin:0;color:#dbe8fb;font-size:.95rem;max-width:56ch}
+.cta-panel .btn{background:#fff;color:var(--brand)}
+.cta-panel .btn:hover{background:#eef4ff}
+/* 评论 / 互动 */
+.interact-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:300;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* FAQ 通用 */
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  margin-bottom:.7rem;
+}
+details.qa summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;font-size:.97rem;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";color:var(--brand-2);font-size:1.2rem;font-weight:700}
+details.qa[open] summary::after{content:"–"}
+details.qa p{margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem}
+footer.site-footer{
+  background:#132a52;color:#c7d6ee;margin-top:2.5rem;padding:2.6rem 1.1rem 1.4rem;
+}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem;font-size:.87rem}
+footer a{color:#a9c1e6}
+footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;color:#8fa8cd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,78,156,.35);opacity:0;pointer-events:none;transition:.25s ease;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#194080}
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,28,50,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:400;opacity:0;pointer-events:none;transition:.22s ease;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.5rem 1.5rem 1.3rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem}
+.modal .close{
+  float:right;border:0;background:#eef3fb;color:var(--ink-2);width:32px;height:32px;
+  border-radius:8px;cursor:pointer;font-size:1rem;
+}
+.modal label{display:block;font-size:.85rem;font-weight:600;margin:.7rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid #c9d6ea;border-radius:9px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);
+}
+.modal textarea{min-height:86px;resize:vertical}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{transform:none}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    display:none;width:100%;
+  }
+  nav.main-nav.open{display:block}
+  .nav-wrap{flex-wrap:wrap}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .3rem}
+  nav.main-nav a{padding:.6rem .7rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero-inner{padding:2.4rem 1.1rem 2rem}
+  .footer-inner{grid-template-columns:1fr}
+  .cta-panel{padding:1.8rem 1.2rem}
+  .cta-panel h2{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="mangadex漫画官网 首页">
+      <span class="logo-mark" aria-hidden="true">M</span>
+      <span>mangadex漫画官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">官网概览</a></li>
+        <li><a href="#features">平台功能</a></li>
+        <li><a href="#library">阅读指南</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">MANGA COMMUNITY GUIDE</span>
+      <h1>mangadex漫画官网 · <span class="hl">MangaDex</span> 在线阅读与社区指引</h1>
+      <p class="lead">mangadex漫画官网是面向全球漫画读者的开放社区平台，提供多语言章节、读者翻译协作与清晰的作品信息。本页整理了入口辨识、功能说明、阅读方式与社区礼仪，帮你快速上手 MangaDex 的日常使用。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">开始阅读指南</a>
+        <a class="btn btn-ghost" href="#features">查看平台功能</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>40+</b><span>支持语言</span></div>
+        <div class="stat"><b>数千</b><span>收录作品</span></div>
+        <div class="stat"><b>24小时</b><span>社区更新</span></div>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=70" alt="MangaDex 漫画阅读场景，桌面摊开漫画书与阅读笔记">
+      <figcaption>mangadex漫画官网阅读场景示意</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+  <section id="about">
+    <div class="section-head">
+      <h2>关于 mangadex漫画官网 的定位与特色</h2>
+      <p>mangadex漫画官网并非传统出版社门户，而是由社区驱动、以读者翻译为核心的多语言漫画阅读与讨论平台。理解它的结构，能让你少走弯路。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">社区驱动</span>
+        <h3>读者翻译协作机制</h3>
+        <p>MangaDex 的章节内容主要来自志愿者翻译组。每个章节都标注语言、上传时间与所属团队，读者可以按自己喜欢的语言筛选。这种模式让<strong>mangadex漫画官网</strong>在没有官方授权的作品上依然保持多样性。</p>
+        <ul class="feature-list">
+          <li>多语言章节并列展示</li>
+          <li>翻译组主页可追踪</li>
+          <li>章节更新推送与收藏</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="tag">作品信息</span>
+        <h3>结构化的漫画数据库</h3>
+        <p>每部作品都有独立的条目页，包含作者、连载状态、原始语言、题材标签、替代标题与相关作品。对于想系统整理阅读书单的读者来说，mangadex漫画官网的条目页相当于一份免费且持续的漫画索引。</p>
+        <ul class="feature-list">
+          <li>作者与画师字段完整</li>
+          <li>题材标签可交叉检索</li>
+          <li>章节列表按语言分组</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="tag">阅读体验</span>
+        <h3>面向长阅读的界面设计</h3>
+        <p>MangaDex 的阅读器提供单页、双页、横向翻页与长条滚动模式，并支持亮度、适用方向与键盘快捷键。夜读与移动端访问时的排版适应性，是 mangadex漫画官网被反复提及的使用优势。</p>
+        <ul class="feature-list">
+          <li>多种翻页模式可切换</li>
+          <li>阅读进度自动记录</li>
+          <li>移动端手势翻页</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="section-head">
+      <h2>平台核心功能：从检索到阅读的完整链路</h2>
+      <p>熟悉 mangadex漫画官网 的功能分区，你的检索效率会明显提升。下面按「找 → 看 → 管」的顺序拆解常用能力。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>高级检索与标签筛选</h3>
+        <p>在搜索框输入作品名、作者名或替代标题即可命中；更精细的需求可以使用标签组合，例如「日常 + 治愈 + 已完结」，再按最近更新排序。mangadex漫画官网 的检索页支持排除标签，这对避雷不适合自己的题材很有帮助。</p>
+      </article>
+      <article class="card">
+        <h3>收藏、关注与阅读列表</h3>
+        <p>登录后可以把作品加入阅读清单，按「正在追」「稍后看」「已看完」分类；关注作品后，新章节会在你的动态中出现。读者普遍把 mangadex漫画官网 的收藏系统当作长期追更的记忆外挂。</p>
+      </article>
+      <article class="card">
+        <h3>社区讨论与章节评论</h3>
+        <p>每个章节末尾都有独立评论区，讨论通常围绕剧情、翻译用词与作画细节展开。参与讨论时保持礼貌、避免剧透，是 mangadex漫画官网 社区长期形成的默契。</p>
+      </article>
+      <article class="card">
+        <h3>翻译组与志愿者体系</h3>
+        <p>有兴趣参与翻译的读者可以申请加入翻译组，或在作品页提交缺章请求。mangadex漫画官网 的协作规则强调尊重原作者与不重发他人已完成的版本，建议先阅读站内指引再行动。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="section-head">
+      <h2>阅读指南：按题材与状态筛选作品</h2>
+      <p>下面是一组常见题材的阅读方向，支持关键词即时筛选与标签切换，帮助你练习 mangadex漫画官网 的检索思路。数据为示意整理，便于说明分类方法。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <label for="searchInput" style="position:absolute;left:-9999px">搜索作品或题材</label>
+      <input type="search" id="searchInput" placeholder="输入作品名、作者或题材，例如：日常、悬疑、已完结">
+      <div class="chips" role="group" aria-label="题材标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-tag="奇幻" aria-pressed="false">奇幻</button>
+        <button class="chip" data-tag="运动" aria-pressed="false">运动</button>
+        <button class="chip" data-tag="治愈" aria-pressed="false">治愈</button>
+      </div>
+    </div>
+    <p class="filter-result" id="filterResult" aria-live="polite">共 6 条阅读方向</p>
+
+    <div class="grid grid-3" id="libraryGrid">
+      <article class="card article-card" data-tags="日常 治愈" data-title="午后街角面包店">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="午后街角面包店主题插画，暖色系面包陈列场景">
+        <div class="body">
+          <div class="meta">日常 / 治愈 · 已完结 · 8 话</div>
+          <h3>午后街角面包店</h3>
+          <p>以社区面包店为舞台的短篇合集，节奏舒缓，适合作为 mangadex漫画官网 入门阅读的第一部日常向作品。</p>
+          <div class="actions">
+            <button class="like-btn" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="悬疑" data-title="雾港档案室">
+        <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=700&q=70" alt="雾港档案室主题插画，雾中港口与档案柜场景">
+        <div class="body">
+          <div class="meta">悬疑 / 推理 · 连载中 · 32 话</div>
+          <h3>雾港档案室</h3>
+          <p>围绕旧市档案馆遗失卷宗展开的群像推理，线索密度高，评论区讨论尤其活跃，是 mangadex漫画官网 悬疑标签下的代表方向。</p>
+          <div class="actions">
+            <button class="like-btn" data-count="305" aria-pressed="false">♥ <span>305</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="奇幻" data-title="星桥旅人">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="星桥旅人主题插画，夜色星空与远山桥梁">
+        <div class="body">
+          <div class="meta">奇幻 / 冒险 · 连载中 · 61 话</div>
+          <h3>星桥旅人</h3>
+          <p>旅行者沿着星桥寻找失落的渡口，世界观设定扎实，适合喜欢长篇冒险的读者在 mangadex漫画官网 长期追读。</p>
+          <div class="actions">
+            <button class="like-btn" data-count="472" aria-pressed="false">♥ <span>472</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="运动" data-title="少年游泳队">
+        <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=700&q=70" alt="少年游泳队主题插画，泳池中训练的选手与水面反光">
+        <div class="body">
+          <div class="meta">运动 / 青春 · 连载中 · 45 话</div>
+          <h3>少年游泳队</h3>
+          <p>从地方泳队到全国赛事的成长线，比赛分镜张力足，是 mangadex漫画官网 运动分类下讨论度较高的一类题材。</p>
+          <div class="actions">
+            <button class="like-btn" data-count="219" aria-pressed="false">♥ <span>219</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="治愈 日常" data-title="四季茶室手记">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="四季茶室手记主题插画，茶具与木质桌面">
+        <div class="body">
+          <div class="meta">治愈 / 美食 · 连载中 · 27 话</div>
+          <h3>四季茶室手记</h3>
+          <p>以节气为线索的茶室日常，图文并重的舒缓叙事，在 mangadex漫画官网 常见的治愈系阅读清单中出现频率很高。</p>
+          <div class="actions">
+            <button class="like-btn" data-count="163" aria-pressed="false">♥ <span>163</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="悬疑 奇幻" data-title="旧城钟楼传说">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="旧城钟楼传说主题插画，雾气弥漫的老城钟楼">
+        <div class="body">
+          <div class="meta">悬疑 / 奇幻 · 已完结 · 18 话</div>
+          <h3>旧城钟楼传说</h3>
+          <p>短篇闭环结构，氛围浓郁，适合作者向阅读者了解 mangadex漫画官网 上连载章节与完结作品在检索上的差异。</p>
+          <div class="actions">
+            <button class="like-btn" data-count="97" aria-pressed="false">♥ <span>97</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="section-head">
+      <h2>社区动态与使用观察</h2>
+      <p>围绕 mangadex漫画官网 的日常使用，近期读者关注的议题集中在语言版本、检索效率与社区规范三个方面。</p>
+    </div>
+    <div class="grid grid-2">
+      <div>
+        <ul class="timeline">
+          <li>
+            <span class="tl-date">2026-11-28</span>
+            <h3>章节语言筛选体验持续优化</h3>
+            <p>读者可在作品页直接按语言筛选章节，减少在多个翻译组版本之间来回查找的时间，这对依赖 mangadex漫画官网 追更的跨语言读者帮助明显。</p>
+          </li>
+          <li>
+            <span class="tl-date">2026-11-19</span>
+            <h3>题材标签组合检索被更多使用</h3>
+            <p>社区讨论显示，使用「标签 + 状态 + 更新时间」三段式检索的读者，其查找有效率显著提升，也降低了在 mangadex漫画官网 上漫无目的翻页的情况。</p>
+          </li>
+          <li>
+            <span class="tl-date">2026-11-06</span>
+            <h3>阅读礼仪与剧透提醒被反复强调</h3>
+            <p>章节评论区持续提醒读者在讨论新章时标注剧透警告，这一约定让 mangadex漫画官网 的讨论氛围保持友好，也保护了新读者的首次阅读体验。</p>
+          </li>
+          <li>
+            <span class="tl-date">2026-10-22</span>
+            <h3>移动端长条滚动阅读反馈集中</h3>
+            <p>多位读者反馈竖屏长条滚动更适合碎片时间阅读，mangadex漫画官网 阅读器的模式切换因此在移动场景下被更频繁地使用。</p>
+          </li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>入门三步走</h3>
+        <p>第一次接触 mangadex漫画官网 时，不必急于收藏大量作品。建议按下面的顺序建立习惯：</p>
+        <ul class="feature-list">
+          <li><strong>第一步：</strong>先用题材标签缩小范围，选两到三部试读。</li>
+          <li><strong>第二步：</strong>把确认喜欢的作品加入阅读清单，并订阅章节更新。</li>
+          <li><strong>第三步：</strong>参与章节评论，逐步熟悉社区讨论的节奏与规范。</li>
+        </ul>
+        <p>完成这三步后，你基本已经掌握 mangadex漫画官网 的核心使用方式，后续只需根据阅读偏好微调检索条件即可。</p>
+        <div class="interact-row">
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="section-head">
+      <h2>常见问题：mangadex漫画官网 使用答疑</h2>
+      <p>以下问题来自读者的高频咨询，点击条目即可展开查看解答。</p>
+    </div>
+
+    <details class="qa">
+      <summary>mangadex漫画官网 搜索不到某部作品怎么办？</summary>
+      <p>先确认拼写与语言，尝试使用作品的英文标题、日文原名或作者名检索；也可以在作品页面的「替代标题」字段中查找。若仍无结果，可能是该作品尚未被收录，或章节尚在审核中。</p>
+    </details>
+    <details class="qa">
+      <summary>同一个章节出现多个语言版本，该看哪一个？</summary>
+      <p>mangadex漫画官网 会按语言分组展示章节，你可以优先选择熟悉语言的版本。不同版本在翻译风格上有差异，若在意用词准确度，可对照原版语言版本阅读。</p>
+    </details>
+    <details class="qa">
+      <summary>阅读进度为什么会突然中断？</summary>
+      <p>阅读进度依赖账号记录。未登录状态下的记录可能不会被长期保存，建议登录后再阅读；同时确认浏览器未开启无痕模式或清除站点数据。</p>
+    </details>
+    <details class="qa">
+      <summary>如何参与章节翻译或提交缺章请求？</summary>
+      <p>可在作品页面查看翻译组信息并按其指引申请加入，或提交缺章请求。参与前请阅读站点规则，强调尊重原作者、不重发他人已完成版本。</p>
+    </details>
+    <details class="qa">
+      <summary>在 mangadex漫画官网 评论区发言需要注意什么？</summary>
+      <p>避免剧透、不带节奏、不在评论区讨论与作品无关的争议话题。遇到不当内容可通过举报功能反馈，社区管理会依据规则处理。</p>
+    </details>
+
+    <div class="interact-row">
+      <button class="btn btn-primary" id="openReport" type="button">举报不良内容</button>
+      <button class="btn btn-ghost" id="openSubmit" type="button">投稿题材推荐</button>
+      <button class="btn btn-ghost" id="openAuthor" type="button">查看编者信息</button>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="cta-panel">
+      <div>
+        <h2>把 mangadex漫画官网 加入你的阅读日常</h2>
+        <p>从一部喜欢的短篇开始，逐步建立属于自己的漫画书架。收藏、追更、讨论，三步就能让阅读变得有条理。</p>
+      </div>
+      <a class="btn" href="#top">回到页面顶部</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>mangadex漫画官网 · 指引站</h4>
+      <p style="font-size:.87rem;margin:0;color:#a9c1e6">本页为 MangaDex 社区使用与阅读指引内容站，汇总入口辨识、功能说明、检索技巧与社区礼仪，帮助读者更高效地使用 mangadex漫画官网 开展日常阅读。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">官网概览</a></li>
+        <li><a href="#features">平台功能</a></li>
+        <li><a href="#library">阅读指南</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读建议</h4>
+      <ul>
+        <li><a href="#library">按题材筛选</a></li>
+        <li><a href="#library">完结作品清单</a></li>
+        <li><a href="#news">新手三步走</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>社区规范</h4>
+      <ul>
+        <li><a href="#faq">剧透标记提醒</a></li>
+        <li><a href="#faq">举报与反馈</a></li>
+        <li><a href="#faq">翻译协作规则</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 mangadex漫画官网 指引站 · 内容为使用说明整理</span>
+    <span>更新日期：2026/12/03</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="reportTitle">举报不良内容</h3>
+    <p>请描述你在 mangadex漫画官网 相关内容中遇到的问题，我们会整理后反馈。</p>
+    <label for="reportType">问题类型</label>
+    <input id="reportType" type="text" placeholder="例如：剧透未标注、恶意刷屏、章节错误">
+    <label for="reportDesc">补充说明</label>
+    <textarea id="reportDesc" placeholder="请尽量写明作品名与章节位置"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" data-close type="button">取消</button>
+      <button class="btn btn-primary" id="reportSubmit" type="button">提交举报</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿题材推荐</h3>
+    <p>欢迎推荐你觉得值得一看的题材方向，我们会整理进阅读指南。</p>
+    <label for="submitTitleInput">推荐题材</label>
+    <input id="submitTitleInput" type="text" placeholder="例如：职场成长、乡村生活">
+    <label for="submitWhy">推荐理由</label>
+    <textarea id="submitWhy" placeholder="说说它的看点与适合的读者"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" data-close type="button">取消</button>
+      <button class="btn btn-primary" id="submitSend" type="button">提交推荐</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="authorTitle">编者信息</h3>
+    <p><strong>mangadex漫画官网 指引组</strong></p>
+    <p>长期整理 MangaDex 使用说明、检索技巧与社区礼仪，内容以实务经验为主，随社区功能变化持续修订。本页所有阅读方向均为示意整理，用于说明检索与分类方法。</p>
+    <p>最后更新：2026/12/03</p>
+    <div class="row">
+      <button class="btn btn-primary" data-close type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"mangadex漫画官网",
+  "alternateName":"MangaDex 阅读与社区指引",
+  "url":"https://www.mangadex-guide.example/",
+  "description":"mangadex漫画官网信息站，汇总MangaDex在线阅读入口、多语言漫画社区、章节更新与阅读技巧。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"mangadex漫画官网 指引站"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#libraryGrid .article-card'));
+  var filterResult = document.getElementById('filterResult');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var title = card.dataset.title || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentTag === '全部' || tags.indexOf(currentTag) > -1;
+      var queryOk = q === '' || title.toLowerCase().indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1 || text.indexOf(q) > -1;
+      var visible = tagOk && queryOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    filterResult.textContent = '共 ' + shown + ' 条阅读方向' + (q ? '（关键词：' + q + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.count, 10);
+      var num = base + (pressed ? 0 : 1);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.querySelector('span').textContent = num;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可复制本页链接分享给同好');
+    }
+  });
+
+  /* 弹窗通用逻辑 */
+  function openModal(el){
+    el.classList.add('show');
+    el.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(el){
+    el.classList.remove('show');
+    el.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(btn){
+      btn.addEventListener('click', function(){ closeModal(mask); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(closeModal);
+    }
+  });
+
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal(document.getElementById('reportModal'));
+  });
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal(document.getElementById('submitModal'));
+  });
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal(document.getElementById('authorModal'));
+  });
+
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    closeModal(document.getElementById('reportModal'));
+    showToast('举报已提交，感谢你的反馈');
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    closeModal(document.getElementById('submitModal'));
+    showToast('推荐已提交，我们会尽快整理');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
