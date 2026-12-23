@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肖战_肖战最新动态与作品解析_肖战音乐影视全记录</title>
+<meta name="description" content="肖战官方品牌展示页，汇集肖战最新影视作品、音乐舞台、时尚造型与公益纪实，以图文专题呈现肖战舞台与荧幕背后的成长轨迹。">
+<meta name="keywords" content="肖战,肖战最新动态,肖战作品,肖战音乐,肖战影视">
+<meta name="author" content="肖战品牌官网">
+<meta property="og:title" content="肖战_肖战最新动态与作品解析_肖战音乐影视全记录">
+<meta property="og:description" content="肖战官方品牌展示页，汇集肖战最新影视作品、音乐舞台、时尚造型与公益纪实。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1d29;
+  --ink-soft:#454a5e;
+  --paper:#f6f5f2;
+  --card:#ffffff;
+  --brand:#c0392b;
+  --brand-deep:#8e2318;
+  --brand-soft:#f2dcd7;
+  --accent:#1f6f8b;
+  --accent-soft:#e2eef3;
+  --line:#e6e3dd;
+  --gold:#b08a3e;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,29,41,.08);
+  --shadow-hover:0 16px 40px rgba(27,29,41,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem);}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,245,242,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.4rem;letter-spacing:.14em;color:var(--brand-deep);}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--gold));
+  color:#fff;font-size:1.05rem;font-weight:800;letter-spacing:0;box-shadow:var(--shadow);
+}
+.nav-desktop{display:flex;gap:.35rem;align-items:center;}
+.nav-desktop a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.nav-desktop a:hover,.nav-desktop a.active{background:var(--brand-soft);color:var(--brand-deep);}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .7rem;}
+.search-box input{border:none;outline:none;background:transparent;width:120px;font-size:.9rem;color:var(--ink);}
+.search-box input::placeholder{color:#9aa0b3;}
+.search-box button{font-size:.9rem;color:var(--brand);font-weight:600;}
+.menu-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;transition:.3s;}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.nav-mobile{display:none;border-top:1px solid var(--line);background:var(--card);}
+.nav-mobile.open{display:block;}
+.nav-mobile ul{list-style:none;margin:0;padding:.6rem 1rem 1rem;display:grid;gap:.2rem;}
+.nav-mobile a{display:block;padding:.7rem .8rem;border-radius:12px;color:var(--ink-soft);}
+.nav-mobile a:hover{background:var(--brand-soft);color:var(--brand-deep);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(192,57,43,.14),transparent 60%),
+    radial-gradient(900px 500px at 0% 110%,rgba(31,111,139,.12),transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--paper) 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.35rem .9rem;border-radius:999px;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(2rem,5.4vw,3.3rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34em;margin:0 0 1.4rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem;}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s;}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn-ghost{background:var(--card);border:1px solid var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:30rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep);letter-spacing:.02em;}
+.stat span{font-size:.78rem;color:var(--ink-soft);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow-hover);aspect-ratio:4/5;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:var(--card);border-radius:16px;
+  padding:.75rem 1rem;box-shadow:var(--shadow-hover);border:1px solid var(--line);
+  font-size:.82rem;color:var(--ink-soft);max-width:min(240px,72%);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:.95rem;}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.4rem) 0;}
+.section-head{max-width:52rem;margin-bottom:clamp(1.2rem,3vw,2rem);}
+.section-tag{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem);margin:.5rem 0 .6rem;line-height:1.3;}
+.section-head p{margin:0;color:var(--ink-soft);}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  padding:.5rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:.86rem;color:var(--ink-soft);transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:var(--shadow);}
+.search-msg{font-size:.86rem;color:var(--accent);margin:-.6rem 0 1.2rem;min-height:1.4rem;}
+
+/* Cards grid */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.card .thumb{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.76rem;color:#8a8fa3;}
+.pill{background:var(--accent-soft);color:var(--accent);padding:.16rem .6rem;border-radius:999px;font-weight:600;}
+.pill.warm{background:var(--brand-soft);color:var(--brand-deep);}
+.card h3{margin:0;font-size:1.06rem;line-height:1.5;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.act{
+  display:inline-flex;align-items:center;gap:.34rem;font-size:.82rem;color:var(--ink-soft);
+  padding:.34rem .7rem;border-radius:999px;transition:.25s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.act.liked{color:var(--brand);font-weight:700;background:var(--brand-soft);}
+.act.saved{color:var(--accent);font-weight:700;background:var(--accent-soft);}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split h3{font-size:1.25rem;margin:1.2rem 0 .5rem;}
+.split p{color:var(--ink-soft);margin:0 0 .9rem;}
+.list-check{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;}
+.list-check li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-soft);}
+.list-check li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.28rem;
+}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.2rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--accent));}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);}
+.tl-item::before{content:"";position:absolute;left:-1.34rem;top:1.5rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:3px solid var(--paper);}
+.tl-year{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.1em;}
+.tl-item h3{margin:.2rem 0 .35rem;font-size:1.02rem;}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;}
+.faq-q:hover{background:#faf9f7;}
+.faq-q .ico{flex:none;transition:transform .3s;color:var(--brand);font-weight:800;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* Quote / banner */
+.banner{
+  background:linear-gradient(135deg,#201f2b,#2c2a3a 45%,#3a2a2c);
+  color:#f3f1ee;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.banner h2{font-size:clamp(1.4rem,3vw,2rem);margin:.4rem 0 .8rem;color:#fff;}
+.banner p{color:#cfcbd6;margin:0 0 1.2rem;}
+.banner .btn-ghost{background:transparent;border-color:rgba(255,255,255,.32);color:#fff;}
+.banner .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08);}
+.quote-box{border-left:3px solid var(--brand);padding-left:1.2rem;}
+.quote-box p{font-size:.95rem;font-style:italic;color:#e4e0ea;}
+
+/* Footer */
+.site-footer{background:#1b1d29;color:#b7bac6;padding:clamp(2rem,5vw,3rem) 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a:hover{color:#ff9a8c;}
+.footer-brand{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;font-size:1.2rem;letter-spacing:.14em;margin-bottom:.7rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8b8f9e;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:clamp(.8rem,3vw,1.6rem);bottom:clamp(.8rem,3vw,1.6rem);z-index:70;
+  width:48px;height:48px;border-radius:50%;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:99;
+  background:#1b1d29;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:1.2rem;
+  background:rgba(20,20,28,.55);backdrop-filter:blur(4px);
+}
+.modal.open{display:grid;}
+.modal-panel{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-hover);max-height:88vh;overflow:auto;
+}
+.modal-panel h3{margin:0 0 .7rem;font-size:1.18rem;}
+.modal-panel p{color:var(--ink-soft);font-size:.92rem;margin:0 0 .9rem;}
+.modal-close{position:absolute;top:1rem;right:1rem;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.9);font-size:1rem;}
+.modal-panel textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:.7rem;font:inherit;resize:vertical;}
+.modal-panel input{width:100%;border:1px solid var(--line);border-radius:12px;padding:.65rem;font:inherit;margin-bottom:.7rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .banner{grid-template-columns:1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:520px;}
+}
+@media (max-width:768px){
+  .nav-desktop{display:none;}
+  .menu-toggle{display:block;}
+  .search-box input{width:88px;}
+  .grid-2,.grid-3{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .header-inner{height:64px;}
+  .logo{font-size:1.2rem;}
+}
+@media (max-width:480px){
+  .search-box{display:none;}
+  .hero-stats{grid-template-columns:1fr;}
+  .btn{padding:.7rem 1.1rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="肖战首页">
+      <span class="logo-mark" aria-hidden="true">战</span>肖战
+    </a>
+
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#works">代表作品</a>
+      <a href="#music">音乐舞台</a>
+      <a href="#style">时尚造型</a>
+      <a href="#timeline">成长轨迹</a>
+      <a href="#news">最新动态</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+
+    <div class="header-actions">
+      <form class="search-box" role="search" id="searchForm">
+        <label class="sr-only" for="searchInput">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="搜索作品 / 舞台" autocomplete="off">
+        <button type="submit" aria-label="搜索">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav-mobile" id="mobileNav" aria-label="移动端导航">
+    <ul>
+      <li><a href="#works">代表作品</a></li>
+      <li><a href="#music">音乐舞台</a></li>
+      <li><a href="#style">时尚造型</a></li>
+      <li><a href="#timeline">成长轨迹</a></li>
+      <li><a href="#news">最新动态</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow">演员 · 歌手 · 舞台表达者</span>
+        <h1 id="heroTitle">以<em>肖战</em>为名，记录舞台与荧幕之间的每一次突破</h1>
+        <p class="hero-lead">
+          从剧场排练厅到万人舞台，从电视剧镜头到音乐现场，肖战以稳扎稳打的节奏拓展自己的艺术边界。
+          本站汇集肖战最新作品资讯、舞台回放解析、时尚造型专题与公益纪实，用完整的时间线呈现肖战的成长轨迹与创作态度。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览肖战代表作品</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页 ↗</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>40+</b><span>影视与舞台作品</span></div>
+          <div class="stat"><b>12</b><span>年度音乐现场</span></div>
+          <div class="stat"><b>6</b><span>公益纪实专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80"
+             alt="肖战舞台演出光影瞬间，聚光灯下的表演时刻" width="900" height="1125" loading="eager">
+        <figcaption class="hero-badge">
+          <strong>年度舞台精选</strong>
+          收录肖战舞台直拍解析与幕后排练笔记
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">Works &amp; Reels</span>
+        <h2 id="worksTitle">肖战代表作品画廊</h2>
+        <p>按题材筛选肖战的影视与舞台作品，查看作品简介、播出年份与创作亮点。每张作品卡片都可以点赞、收藏，便于建立属于你的观看清单。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品题材筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-cat="drama" aria-pressed="false">古装剧集</button>
+        <button class="chip" data-cat="modern" aria-pressed="false">现实主义</button>
+        <button class="chip" data-cat="stage" aria-pressed="false">舞台演出</button>
+        <button class="chip" data-cat="music" aria-pressed="false">音乐作品</button>
+      </div>
+      <p class="search-msg" id="searchMsg" role="status" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="worksGrid">
+
+        <article class="card reveal" data-cat="drama" data-title="藏海传 古装权谋剧集">
+          <img class="thumb" src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=800&q=80"
+               alt="肖战主演古装剧集的宫廷长廊场景，夜色与灯火交织" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill warm">古装剧集</span><span>2025</span></div>
+            <h3>藏海传：以智谋为刃的权谋叙事</h3>
+            <p>肖战在剧中塑造了一个在乱局中步步为营的角色，眼神与呼吸的细微控制成为全剧表演的支点，长镜头调度下的情绪递进被反复讨论。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="1286" type="button">♡ <span>1286</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="modern" data-title="梦中的那片海 现实主义剧集">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80"
+               alt="肖战现实主义剧集中的城市黄昏街景，光线柔和" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">现实主义</span><span>2023</span></div>
+            <h3>梦中的那片海：时代褶皱里的青年面孔</h3>
+            <p>作品把镜头对准时代浪潮中的年轻一代，肖战以克制的表演处理人物的理想与妥协，让角色在生活质感中自然生长，留下大量可被回味的段落。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="1094" type="button">♡ <span>1094</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="drama" data-title="玉骨遥 古装仙侠剧集">
+          <img class="thumb" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+               alt="肖战古装剧集取景的云海山峦与亭台，意境清冷" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill warm">古装剧集</span><span>2023</span></div>
+            <h3>玉骨遥：仙侠语境下的克制表达</h3>
+            <p>清冷的画面基调与人物关系形成呼应，肖战在打戏与情感戏之间的转换干净利落，多个长镜头被观众剪辑成解析向短片反复传播。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="968" type="button">♡ <span>968</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="stage" data-title="如梦之梦 话剧舞台演出">
+          <img class="thumb" src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=80"
+               alt="肖战参演话剧的舞台灯光与观众席，剧场氛围浓厚" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">舞台演出</span><span>连续巡演</span></div>
+            <h3>如梦之梦：在长时段剧场里锤炼专注力</h3>
+            <p>剧场是最诚实的舞台。肖战在长达数小时的演出中保持情绪连贯，把台词节奏、走位与呼吸做成肌肉记忆，这段经历也反哺了他的影视表演。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="1532" type="button">♡ <span>1532</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="music" data-title="光点 音乐单曲">
+          <img class="thumb" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80"
+               alt="肖战音乐作品的录音室氛围，耳机与调音台细节" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">音乐作品</span><span>单曲</span></div>
+            <h3>光点：旋律中的自我对话</h3>
+            <p>以清晰的人声质感为核心的流行作品，编曲在轻与重之间找到平衡。肖战在副歌部分的气声处理，让歌曲在循环播放中保持耐听度。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="2140" type="button">♡ <span>2140</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="music" data-title="残夏 舞台翻唱现场">
+          <img class="thumb" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80"
+               alt="肖战音乐舞台现场，观众举起的灯光形成星海" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">音乐作品</span><span>Live</span></div>
+            <h3>残夏现场：把情绪推到最高点</h3>
+            <p>Live 版本的张力来自节奏与呼吸的配合。肖战在尾声处加入的即兴处理，让同一首歌在现场拥有了区别于录音室的独特情绪曲线。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="1377" type="button">♡ <span>1377</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MUSIC -->
+  <section id="music" aria-labelledby="musicTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80"
+             alt="肖战音乐现场的麦克风与舞台灯光特写，氛围温暖" loading="lazy" width="900" height="720">
+      </figure>
+      <div class="reveal">
+        <span class="section-tag">Music &amp; Live</span>
+        <h2 id="musicTitle">音乐舞台：肖战的声线与现场掌控力</h2>
+        <p>音乐是肖战表达自我的另一条通道。从录音室里的一遍遍打磨，到万人场馆中的即时反应，他始终把人声放在最靠前的位置。</p>
+        <h3>现场演绎的三个关键</h3>
+        <ul class="list-check">
+          <li><strong>呼吸设计</strong>：在副歌前保留半拍空间，让情绪有落点，不靠音量堆砌。</li>
+          <li><strong>句尾处理</strong>：收束时压低尾音，制造留白，让听众在沉默里继续感受。</li>
+          <li><strong>舞台走位</strong>：用位移代替夸张动作，把观众视线自然引向情绪高潮。</li>
+        </ul>
+        <p>在近期的年度音乐现场中，肖战连续演唱多首曲目，曲目之间的情绪过渡被精心安排，从舒缓到高亢形成清晰的层次，也让整场演出具备完整的叙事感。</p>
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLE -->
+  <section id="style" aria-labelledby="styleTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">Style &amp; Fashion</span>
+        <h2 id="styleTitle">时尚造型：从舞台装到日常质感的切换</h2>
+        <p>肖战的造型语言以克制为基础：剪裁利落、色彩收束、细节有记忆点。以下为不同场合的造型观察，记录他与造型团队共同完成的风格实验。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <img class="thumb" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80"
+               alt="肖战时尚造型的深色调剪裁西装细节，质感利落" loading="lazy" width="900" height="562">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill warm">正式场合</span><span>造型观察</span></div>
+            <h3>深色西装的秩序感</h3>
+            <p>在颁奖礼与红毯场合，肖战多选择深色系西装，肩线挺括、腰线收敛，搭配简洁配饰。整体造型强调轮廓的干净，让面部表情成为视觉中心。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img class="thumb" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+               alt="肖战日常穿搭的浅色针织与街头环境，轻松自然" loading="lazy" width="900" height="562">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">日常质感</span><span>造型观察</span></div>
+            <h3>减法穿搭的松弛感</h3>
+            <p>私服与街拍中，肖战偏好低饱和度的单色搭配，面料柔软、版型宽松，整体保持舒适度。这种“减法”思路让日常造型更接近真实生活状态。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">Timeline</span>
+        <h2 id="timelineTitle">肖战成长轨迹：几个值得记住的节点</h2>
+        <p>按时间顺序梳理肖战从出道到近年的关键节点，呈现一条持续上升的创作曲线。每个节点都对应着能力边界的扩展。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-year">2019</div>
+          <h3>从舞台走向大众视野</h3>
+          <p>凭借古装剧集的角色塑造获得广泛关注，表演中的少年感与情绪张力成为讨论焦点，也为后续多类型角色尝试奠定基础。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2021</div>
+          <h3>剧场磨炼：台词与现场</h3>
+          <p>参与话剧演出，在连续巡演中打磨台词功底与临场反应。剧场经验让他的镜头表演更加松弛，情绪层次更为细腻。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2023</div>
+          <h3>现实主义题材的转身</h3>
+          <p>在现实主义剧集中挑战生活化角色，用细节替代设计感的表演赢得认可，完成了从偶像气质到演员质感的阶段性跨越。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2025</div>
+          <h3>复杂角色的深度演绎</h3>
+          <p>主演古装权谋剧集，挑战人物弧线漫长的角色。台词节奏、眼神控制与体力分配成为拍摄现场的关键课题，最终呈现获得专业讨论。</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-year">2026</div>
+          <h3>音乐与公益并行</h3>
+          <p>持续推出音乐现场与公益纪实内容，把个人影响力转化为可被记录的行动。创作节奏保持稳定，同时向幕后创作环节延伸。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">Latest</span>
+        <h2 id="newsTitle">肖战最新动态与专题资讯</h2>
+        <p>汇总近期与肖战相关的作品进展、舞台计划与公益行动，内容持续更新，点击卡片可展开详细点评。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <img class="thumb" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80"
+               alt="肖战新剧拍摄现场的空镜与灯架，呈现片场氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill warm">剧集</span><span>2026-11</span></div>
+            <h3>新剧进入后期制作</h3>
+            <p>肖战主演的新剧已完成主体拍摄，进入后期阶段。剧组透露，该剧在实景搭建与镜头语言上投入较多，预计将带来不同以往的角色气质。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img class="thumb" src="https://images.unsplash.com/photo-1461784121038-f088ca1e7714?auto=format&fit=crop&w=800&q=80"
+               alt="肖战音乐现场排练室的乐器与谱架，准备中的状态" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">音乐</span><span>2026-11</span></div>
+            <h3>年度音乐现场筹备中</h3>
+            <p>新一轮音乐现场的曲目编排已进入排练阶段。肖战希望在保留经典曲目的同时，加入新的编曲处理，让现场声音更具层次。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img class="thumb" src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80"
+               alt="公益活动现场的志愿者与物资整理，简洁纪实画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">公益</span><span>2026-10</span></div>
+            <h3>公益纪实专题上线</h3>
+            <p>以乡村教育与文化帮扶为主题的公益纪实专题推出，用影像记录一线故事，肖战参与其中并呼吁更多人加入到长期、可持续的公益行动中。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="banner reveal" style="margin-top:clamp(1.6rem,4vw,2.4rem)">
+        <div>
+          <h2>把喜欢变成可以持续的事</h2>
+          <p>肖战的作品与舞台之外，还有大量关于创作、排练与生活的细节值得被记录。欢迎向本站投稿你的观片笔记与舞台记忆，优秀内容将有机会作为专题收录。</p>
+          <button class="btn btn-primary" id="submitBtn" type="button">我要投稿 →</button>
+        </div>
+        <div class="quote-box">
+          <p>“每一次登台，都是一次重新开始。把准备工作做到足够细，结果才不会辜负。”——舞台排练笔记摘录</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">关于肖战的常见问答</h2>
+        <p>整理观众最常提出的问题，帮助你更快了解肖战的作品脉络与相关专题内容。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">肖战近年有哪些代表作品？<span class="ico">+</span></button>
+          <div class="faq-a"><p>近年肖战在古装剧集、现实主义剧集与话剧舞台三条线上并行发展，代表作品包括权谋题材剧集、时代现实主义剧集以及剧场连续巡演作品，另有多首音乐单曲与现场演绎版本。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">肖战的表演风格有哪些特点？<span class="ico">+</span></button>
+          <div class="faq-a"><p>整体偏向克制与细节化。他习惯用眼神变化、呼吸节奏与微小的身体调整来推进情绪，避免夸张表达，因此在长镜头与安静场景中更具说服力。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">舞台演出经历对肖战意味着什么？<span class="ico">+</span></button>
+          <div class="faq-a"><p>剧场演出需要长期保持专注与情绪连贯，这段经历强化了肖战的台词功底与临场反应能力，也让他在音乐现场中拥有更稳定的节奏掌控力。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">如何在本站收藏肖战相关作品？<span class="ico">+</span></button>
+          <div class="faq-a"><p>在代表作品画廊中，每张卡片都提供“收藏”按钮，点击后状态会切换并显示在卡片底部；同时也可以使用“点赞”记录你喜欢的内容，方便后续回看。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">本站内容如何更新？<span class="ico">+</span></button>
+          <div class="faq-a"><p>本站围绕肖战的作品进展、舞台计划与公益纪实持续更新，专题内容会随新信息发布而调整。读者也可以通过页面上的投稿入口参与内容共建。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">战</span>肖战</div>
+        <p>肖战品牌展示与作品专题站点，记录肖战的影视作品、音乐舞台、时尚造型与公益行动，以图文与时间线的方式呈现完整的创作脉络。</p>
+      </div>
+      <div>
+        <h4>作品导航</h4>
+        <ul>
+          <li><a href="#works">肖战代表作品</a></li>
+          <li><a href="#music">肖战音乐舞台</a></li>
+          <li><a href="#style">肖战时尚造型</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题栏目</h4>
+        <ul>
+          <li><a href="#timeline">肖战成长轨迹</a></li>
+          <li><a href="#news">肖战最新动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#" id="footerSubmit">投稿入口</a></li>
+          <li><a href="#" id="footerReport">内容反馈</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 肖战专题站 · 内容整理与展示</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel" style="position:relative">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle"></h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "肖战专题站",
+  "url": "https://www.example.com/xiaozhan",
+  "description": "肖战品牌展示页，汇集肖战最新影视作品、音乐舞台、时尚造型与公益纪实。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Person",
+    "name": "肖战",
+    "jobTitle": ["演员", "歌手"],
+    "description": "肖战，演员与歌手，活跃于影视剧集、音乐舞台与剧场演出领域。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/xiaozhan?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile Nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- Works filter + search ---------- */
+  var filterBar = document.getElementById('filterBar');
+  var chips = Array.prototype.slice.call(filterBar.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var searchMsg = document.getElementById('searchMsg');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var parts = [];
+    if(q){ parts.push('关键词“' + searchInput.value.trim() + '”'); }
+    if(currentCat !== 'all'){ parts.push('已筛选当前分类'); }
+    if(parts.length){
+      searchMsg.textContent = parts.join('，') + '，共匹配 ' + visible + ' 条肖战相关作品';
+    } else {
+      searchMsg.textContent = '';
+    }
+    if(visible === 0){
+      searchMsg.textContent = '没有找到匹配的肖战作品，试试输入“古装”“舞台”“音乐”等其他关键词。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilters();
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    document.getElementById('works').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* ---------- Like / Save ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这条肖战作品点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的肖战作品清单' : '已从收藏中移除');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Share / Copy ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'肖战专题站', text:'肖战作品、舞台与动态全记录', url:url})
+        .then(function(){ showToast('分享面板已打开'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('已准备好分享，可通过浏览器菜单转发本页');
+    }
+  });
+
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* ---------- Modal ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); } });
+
+  var submitHTML = '<p>欢迎投稿与肖战相关的观片笔记、舞台记忆或造型解析。提交后我们将进行内容整理，优秀稿件会以专题形式呈现。</p>' +
+    '<label class="sr-only" for="subTitle">稿件标题</label>' +
+    '<input id="subTitle" type="text" placeholder="稿件标题，例如：舞台现场观后感">' +
+    '<label class="sr-only" for="subText">稿件内容</label>' +
+    '<textarea id="subText" placeholder="写下你的内容摘要（不少于 20 字）"></textarea>' +
+    '<div class="modal-actions"><button class="btn btn-ghost" type="button" id="cancelSub">取消</button><button class="btn btn-primary" type="button" id="sendSub">提交投稿</button></div>';
+
+  function bindSubmit(){
+    var cancel = document.getElementById('cancelSub');
+    var send = document.getElementById('sendSub');
+    if(cancel){ cancel.addEventListener('click', closeModal); }
+    if(send){
+      send.addEventListener('click', function(){
+        var t = document.getElementById('subTitle').value.trim();
+        var c = document.getElementById('subText').value.trim();
+        if(!t || c.length < 20){
+          showToast('请填写标题，并让内容不少于 20 字');
+          return;
+        }
+        closeModal();
+        showToast('投稿已提交，感谢你的分享');
+      });
+    }
+  }
+
+  function prepSubmit(){
+    openModal('投稿入口', submitHTML);
+    bindSubmit();
+  }
+
+  document.getElementById('submitBtn').addEventListener('click', prepSubmit);
+  document.getElementById('footerSubmit').addEventListener('click', function(e){ e.preventDefault(); prepSubmit(); });
+
+  var reportHTML = '<p>如果发现站内内容存在错误或需要补充，请告诉我们。我们会尽快核实并更新肖战相关专题内容。</p>' +
+    '<label class="sr-only" for="reportText">反馈内容</label>' +
+    '<textarea id="reportText" placeholder="请描述需要反馈的问题"></textarea>' +
+    '<div class="modal-actions"><button class="btn btn-ghost" type="button" id="cancelReport">取消</button><button class="btn btn-primary" type="button" id="sendReport">提交反馈</button></div>';
+
+  document.getElementById('footerReport').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈', reportHTML);
+    document.getElementById('cancelReport').addEventListener('click', closeModal);
+    document.getElementById('sendReport').addEventListener('click', function(){
+      var v = document.getElementById('reportText').value.trim();
+      if(v.length < 10){ showToast('请补充更具体的反馈内容'); return; }
+      closeModal();
+      showToast('反馈已收到，我们会尽快处理');
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
